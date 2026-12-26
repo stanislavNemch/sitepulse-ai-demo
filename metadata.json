@@ -1,0 +1,6 @@
+{
+  "name": "SitePulse AI — Presale Pitch & AI-Visibility Studio",
+  "description": "Інтерактивне клієнтське демо платформи SitePulse AI для генерації White-Label PDF-пітчів, аудиту AI-видимості та розрахунку ROI для digital-агентств.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
