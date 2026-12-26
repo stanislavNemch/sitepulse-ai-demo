@@ -1,12 +1,22 @@
+<div align="center">
+
 # ⚡ SitePulse AI — Presale Pitch & AI-Visibility Studio
 
 **Інтерактивний B2B SaaS MVP для digital-агентств: автоматизований UX/SEO-зріз, аудит AI-видимості (GEO), детермінований ROI-калькулятор та генерація 6-слайдового White-Label PDF-пітчу за ≤ 60 секунд.**
 
 **Interactive B2B SaaS MVP for digital agencies: automated UX/SEO snapshot, AI-Visibility (GEO) audit, deterministic ROI calculator, and 6-slide White-Label PDF pitch generation in ≤ 60 seconds.**
 
-🌐 **Live Demo:** [sitepulse-ai-demo.vercel.app](https://sitepulse-ai-demo.vercel.app/)
+<p>
+  <a href="#uk">🇺🇦 Українська версія</a> •
+  <a href="#en">🇬🇧 English Version</a> •
+  <a href="https://sitepulse-ai-demo.vercel.app/">🌐 Live Demo</a>
+</p>
+
+</div>
 
 ---
+
+<a id="uk"></a>
 
 # 🇺🇦 Українська версія
 
@@ -25,8 +35,6 @@ Digital-агентства витрачають **3–5 годин** на руч
 5. **Внутрішній Sales Talk Track** — шпаргалка для менеджера (хук, відпрацювання заперечень, м'який CTA), яка **суворо ізольована** від клієнтського PDF.
 
 > **Режим поточного репозиторію:** це **100% автономне клієнтське портфоліо-демо** (без реальних API-ключів та платних зовнішніх викликів). Локальний симулятор пайплайну точно відтворює продакшн-логіку, стани, кешування, квоти та безпекові фільтри.
-
----
 
 ## 🧭 Життєвий цикл проєкту: від ідеї до запуску
 
@@ -50,7 +58,7 @@ Digital-агентства витрачають **3–5 годин** на руч
 * **OOM-краші важкого Playwright при рендері PDF** → перехід на легкий клієнтський/векторний рендеринг (`jsPDF + html2canvas` у демо; `@react-pdf/renderer` у продакшні) без `window.print()`, який блокується в `iframe`.
 
 | Метрика Unit-економіки (Production Target) | Значення | Механізм захисту маржі |
-| :--- | :--- | :--- |
+| ----- | ----- | ----- |
 | **Тариф підписки** | `$49 / міс` | Оплата через Stripe + вебхуки |
 | **Місячна квота** | `25 звітів / міс` | Атомарний облік у `usage_ledger` з автоповерненням при збої |
 | **Цільовий COGS на 1 звіт** | `≤ $0.35` | 24-годинний кеш об'єктивного шару (Search COGS: `$0`) |
@@ -84,12 +92,10 @@ Digital-агентства витрачають **3–5 годин** на руч
 * **Прозорість архітектури (`ArchitectureModal.tsx`):** модальне вікно в шапці з описом продакшн-архітектури, unit-економіки та кнопкою скидання демо-квоти.
 * **Дисципліна релізу:** закладено 20% технічного буфера, Soft Launch на перших користувачах та чіткий **Cut Scope** (перенесення мультикористувацьких ролей та масових аудитів у Phase 2).
 
----
-
 ## 🛠 Технологічний стек
 
 | Категорія | Технології | Призначення |
-| :--- | :--- | :--- |
+| ----- | ----- | ----- |
 | **Frontend Core** | React, TypeScript | Компонентна архітектура та сувора типізація (`src/types/sitepulse.ts`) |
 | **Build & Runtime** | Vite, Bun (`bun.lock`) | Швидка збірка, HMR та керування залежностями |
 | **Стилізація** | Tailwind CSS, PostCSS, шрифт Inter (кирилиця) | Сучасний B2B SaaS UI, адаптивність для десктопу та планшета |
@@ -97,8 +103,6 @@ Digital-агентства витрачають **3–5 годин** на руч
 | **Тестування** | Unit Tests (`src/utils/logic.test.ts`) | Перевірка бізнес-логіки ROI, безпеки та парсингу |
 | **Хостинг / CI** | GitHub + Vercel | Автоматичний деплой публічного демо |
 | **AI & Planning** | Google AI Studio, Gemini, NotebookLM (RAG) | Прототипування, Red Teaming, Spec-Driven Development |
-
----
 
 ## 📂 Структура проєкту
 
@@ -135,8 +139,6 @@ sitepulse-ai-demo/
         └── logic.test.ts            # Юніт-тести ключової бізнес-логіки та безпеки
 ```
 
----
-
 ## 🚀 Швидкий старт (Локальний запуск)
 
 ### Передумови
@@ -169,6 +171,8 @@ bun run build
 
 ---
 
+<a id="en"></a>
+
 # 🇬🇧 English Version
 
 ## 📌 About the Project
@@ -186,8 +190,6 @@ Digital agencies spend **3–5 hours** manually preparing a presale audit for a 
 5. **Internal Sales Talk Track** — agency-only call script (hook, objection handling, soft CTA) **strictly isolated** from the client PDF.
 
 > **Current Repository Mode:** This is a **100% autonomous client-side portfolio demo** (no live API keys, no paid external requests). A local pipeline simulator faithfully reproduces production states, caching, quotas, and security guardrails.
-
----
 
 ## 🧭 Product Lifecycle: From Discovery to Launch
 
@@ -211,7 +213,7 @@ Before coding, the plan underwent an **Adversarial Review** that surfaced and mi
 * **Playwright OOM Crashes** → replaced headless Chromium with lightweight rendering (`jsPDF + html2canvas` in demo; `@react-pdf/renderer` in production), avoiding `window.print()` which fails inside iframes.
 
 | Unit Economics Metric (Production Target) | Target | Margin Protection Mechanism |
-| :--- | :--- | :--- |
+| ----- | ----- | ----- |
 | **Subscription Tier** | `$49 / mo` | Stripe Checkout + Webhooks |
 | **Monthly Quota** | `25 reports / mo` | Atomic `usage_ledger` with auto-refund on failure |
 | **Target COGS per Report** | `≤ $0.35` | 24h objective-layer domain cache (Search COGS: `$0`) |
@@ -245,12 +247,10 @@ Before coding, the plan underwent an **Adversarial Review** that surfaced and mi
 * **Architecture Transparency (`ArchitectureModal.tsx`):** header modal detailing the production architecture, unit economics, and a demo quota reset control.
 * **Release Discipline:** built with a 20% technical buffer, Soft Launch strategy, and explicit **Cut Scope** (deferring multi-user RBAC and bulk audits to Phase 2).
 
----
-
 ## 🛠 Tech Stack
 
 | Category | Technologies | Purpose |
-| :--- | :--- | :--- |
+| ----- | ----- | ----- |
 | **Frontend Core** | React, TypeScript | Component architecture and strict domain typing (`src/types/sitepulse.ts`) |
 | **Build & Runtime** | Vite, Bun (`bun.lock`) | Fast bundling, HMR, and dependency management |
 | **Styling** | Tailwind CSS, PostCSS, Inter Font (Cyrillic) | Clean B2B SaaS UI, desktop & tablet responsiveness |
@@ -258,8 +258,6 @@ Before coding, the plan underwent an **Adversarial Review** that surfaced and mi
 | **Testing** | Unit Tests (`src/utils/logic.test.ts`) | Verification of ROI math, security guardrails, and utilities |
 | **Hosting / CI** | GitHub + Vercel | Automated deployment of the public portfolio demo |
 | **AI & Planning** | Google AI Studio, Gemini, NotebookLM (RAG) | Prototyping, Red Teaming, Spec-Driven Development |
-
----
 
 ## 📂 Project Structure
 
@@ -295,8 +293,6 @@ sitepulse-ai-demo/
         ├── color.ts                 # Automatic brand color contrast calculation
         └── logic.test.ts            # Unit tests for core business logic & security
 ```
-
----
 
 ## 🚀 Quick Start (Local Development)
 
